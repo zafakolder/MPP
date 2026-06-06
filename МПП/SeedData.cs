@@ -36,9 +36,9 @@ namespace RockShop.Web.Data
                 Email = "rockfan@example.com",
                 PasswordHash = "AQAAAAIAAYagAAAAE...", // в реальности хэш, здесь заглушка
                 FullName = "Рокер Петров",
-                Phone = "+7 999 123-45-67",
+                
                 Address = "ул. Рок-н-ролла, д. 42",
-                Role = "User"
+                
             };
             context.Users.Add(user);
             context.SaveChanges();

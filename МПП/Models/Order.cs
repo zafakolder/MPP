@@ -8,7 +8,7 @@ namespace RockShop.Web.Models
     {
         public int Id { get; set; }
 
-        public int? UserId { get; set; }  // null – для гостя
+        public string? UserId { get; set; }  // null – для гостя
 
         [ForeignKey("UserId")]
         public User? User { get; set; }
