@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("МПП")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec7eda0510e16d5e8978a7042ee87bdc1f46d21f")]
 [assembly: System.Reflection.AssemblyProductAttribute("МПП")]
 [assembly: System.Reflection.AssemblyTitleAttribute("МПП")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
