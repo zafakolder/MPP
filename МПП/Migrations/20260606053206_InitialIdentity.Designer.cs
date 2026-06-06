@@ -11,7 +11,7 @@ using RockShop.Web.Data;
 namespace МПП.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20260606025349_InitialIdentity")]
+    [Migration("20260606053206_InitialIdentity")]
     partial class InitialIdentity
     {
         /// <inheritdoc />
@@ -263,7 +263,7 @@ namespace МПП.Migrations
                     b.ToTable("Products");
                 });
 
-            modelBuilder.Entity("RockShop.Web.Models.User", b =>
+            modelBuilder.Entity("User", b =>
                 {
                     b.Property<string>("Id")
                         .HasColumnType("TEXT");
@@ -314,6 +314,12 @@ namespace МПП.Migrations
                     b.Property<bool>("PhoneNumberConfirmed")
                         .HasColumnType("INTEGER");
 
+                    b.Property<string>("RefreshToken")
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime?>("RefreshTokenExpiryTime")
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("SecurityStamp")
                         .HasColumnType("TEXT");
 
@@ -347,7 +353,7 @@ namespace МПП.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserClaim<string>", b =>
                 {
-                    b.HasOne("RockShop.Web.Models.User", null)
+                    b.HasOne("User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -356,7 +362,7 @@ namespace МПП.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserLogin<string>", b =>
                 {
-                    b.HasOne("RockShop.Web.Models.User", null)
+                    b.HasOne("User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -371,7 +377,7 @@ namespace МПП.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("RockShop.Web.Models.User", null)
+                    b.HasOne("User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -380,7 +386,7 @@ namespace МПП.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserToken<string>", b =>
                 {
-                    b.HasOne("RockShop.Web.Models.User", null)
+                    b.HasOne("User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -389,7 +395,7 @@ namespace МПП.Migrations
 
             modelBuilder.Entity("RockShop.Web.Models.Order", b =>
                 {
-                    b.HasOne("RockShop.Web.Models.User", "User")
+                    b.HasOne("User", "User")
                         .WithMany("Orders")
                         .HasForeignKey("UserId");
 
@@ -441,7 +447,7 @@ namespace МПП.Migrations
                     b.Navigation("OrderItems");
                 });
 
-            modelBuilder.Entity("RockShop.Web.Models.User", b =>
+            modelBuilder.Entity("User", b =>
                 {
                     b.Navigation("Orders");
                 });

@@ -291,3 +291,15 @@ E:\ТРПО\МПП\МПП\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
 E:\ТРПО\МПП\МПП\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
 E:\ТРПО\МПП\МПП\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
 E:\ТРПО\МПП\МПП\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\ТРПО\МПП\МПП\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
